@@ -1,0 +1,1 @@
+export default function Page({title,children}){return <main className="pub"><nav><a href="/">Басты</a><a href="/about">Колледж</a><a href="/specialties">Мамандықтар</a><a href="/news">Жаңалықтар</a><a href="/schedule">Кесте</a><a href="/portal">Жеке кабинет</a></nav><h1>{title}</h1>{children}</main>}

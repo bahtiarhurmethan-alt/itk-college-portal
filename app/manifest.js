@@ -1,0 +1,1 @@
+export default function manifest(){return {name:'ITK College порталы',short_name:'ITK',start_url:'/portal',display:'standalone',background_color:'#ffffff',theme_color:'#ffffff',icons:[192,512].map(n=>({src:`/icon-${n}.png`,sizes:`${n}x${n}`,type:'image/png'}))}}

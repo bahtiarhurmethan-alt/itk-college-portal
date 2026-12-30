@@ -7,3 +7,7 @@
 @media(max-width:620px){.side-account{display:flex;margin-top:8px;padding-top:8px}.st table{width:100%;min-width:0}.st th,.st td{padding:9px 5px;font-size:12px;white-space:normal;overflow-wrap:anywhere}.st .pill,.st .attendance-pill{white-space:nowrap}input,select{font-size:16px}}
 
 .pub{max-width:900px;margin:0 auto;padding:16px}.pub nav{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:24px}.pub .panel{padding:20px;margin-bottom:16px}.pub table{width:100%}
+
+nav{display:flex;flex-wrap:wrap;gap:8px}
+nav a,nav a:visited{padding:8px 14px;border-radius:999px;background:#fff;color:#1f2a5c;border:1px solid #e3e6ee;text-decoration:none;font-weight:600}
+nav a:hover{background:#1f2a5c;color:#fff}
